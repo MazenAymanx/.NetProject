@@ -1,0 +1,14 @@
+﻿@model DotNetProject.Models.Category
+@{
+    ViewData["Title"] = "Delete Category";
+}
+<h2>Delete Category</h2>
+<div>
+    <h4>@Model.Name</h4>
+    <p>@Model.Description</p>
+    <form asp-action="DeleteConfirmed" method="post">
+        <input type="hidden" asp-for="CategoryId" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a class="btn btn-secondary" asp-action="Index">Cancel</a>
+    </form>
+</div>
